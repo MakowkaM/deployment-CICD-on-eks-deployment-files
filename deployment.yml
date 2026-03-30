@@ -1,19 +1,19 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: hotstar-deployment
+  name: bar-deployment
 spec:
   replicas: 3 # Number of desired replicas
   selector:
     matchLabels:
-      app: hotstar
+      app: bar
   template:
     metadata:
       labels:
-        app: hotstar
+        app: bar
     spec:
       containers:
       - name: hotstar
-        image: 038462771803.dkr.ecr.us-east-1.amazonaws.com/hotstar:1
+        image: 038462771803.dkr.ecr.us-east-1.amazonaws.com/bar:1
         ports:
         - containerPort: 3000  # Port your application listens on
